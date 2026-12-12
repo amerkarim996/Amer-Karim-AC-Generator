@@ -10,7 +10,7 @@ Live page: https://amerkarim996.github.io/Amer-Karim-AC-Generator/
 
     ω = 2π f        emf₀ = N A B ω        emf_rms = emf₀ / √2        e = emf₀ sin θ
 
-The page reports the peak and rms emf, the angular frequency, the period, and the emf at the angle you give. The peak is at the angle where the coil is parallel to the field and the emf is zero at right angles to it, which is the orientation point the exam asks about.
+The page reports the peak and rms emf, the angular frequency, the period, and the emf at the angle you give. That angle is measured between the normal to the coil and the field, so the emf is zero when the normal lies along the field (the coil plane perpendicular to it) and at its peak a quarter turn later, when the coil plane is parallel to the field. That orientation pair is what the exam asks about.
 
 **Card 2 — the frequency for a wanted rms emf.** With the same coil and field,
 
